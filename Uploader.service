@@ -1,0 +1,15 @@
+[Unit]
+Description=Modem Monitor Service
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 /mnt/apps/Uploader/Uploader.py
+Restart=always
+RestartSec=5
+User=pi5
+StandardInput=null
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
